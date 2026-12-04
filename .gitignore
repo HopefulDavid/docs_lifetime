@@ -4,5 +4,3 @@
 node_modules/
 .idea/
 
-# Místní index Repowise, vzniká znovu příkazem repowise init nebo update.
-.repowise/
