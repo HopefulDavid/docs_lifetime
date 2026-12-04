@@ -76,7 +76,7 @@ Push do větve `main` po úspěšné kontrole web zveřejní a pošle e-mailové
 
 1. `bun run validate` skončí bez chyby.
 2. Commit má českou zprávu podle Conventional Commits, například `feat(content): přidá recept na zelňačku`. Zpráva se objeví na veřejné stránce [Změny](https://hopefuldavid.github.io/docs_lifetime/changelog.html) a předpona (`feat`, `fix`, `docs` a další) určuje její kategorii.
-3. Po pushi do `main` workflow `Dokumentace` v GitHub Actions web znovu ověří, sestaví a nahraje do větve `gh-pages`. Úspěšný běh je na kartě Actions zelený a web ukazuje novou verzi.
+3. Po pushi do `main` workflow `Dokumentace` v GitHub Actions web ověří a sestaví. K publikování do `gh-pages` použije výstup z téže kontroly. Úspěšný běh je na kartě Actions zelený a web ukazuje novou verzi.
 
 Chybnou změnu vrátí `git revert` a další push.
 
